@@ -58,7 +58,7 @@ The application includes:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone (https://github.com/Neema2023/week5-day3-es6.git)
 ```
 
 ### 2. Navigate to the Project Directory
